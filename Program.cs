@@ -1,4 +1,4 @@
-namespace SistemaMecanica_GMDSV
+namespace SistemaMecanica_MNR
 {
     internal static class Program
     {

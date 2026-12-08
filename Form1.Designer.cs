@@ -1,4 +1,4 @@
-﻿namespace SistemaMecanica_GMDSV
+﻿namespace SistemaMecanica_MNR
 {
     partial class Form1
     {
@@ -28,82 +28,78 @@
         /// </summary>
         private void InitializeComponent()
         {
-            txtLogin = new Label();
-            txtSenha = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            label1 = new Label();
+            label2 = new Label();
+            txtLogin = new TextBox();
+            txtSenha = new TextBox();
             btnEntrar = new Button();
             SuspendLayout();
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(110, 117);
+            label1.Name = "label1";
+            label1.Size = new Size(60, 25);
+            label1.TabIndex = 0;
+            label1.Text = "Login:";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(110, 155);
+            label2.Name = "label2";
+            label2.Size = new Size(64, 25);
+            label2.TabIndex = 1;
+            label2.Text = "Senha:";
+            // 
             // txtLogin
             // 
-            txtLogin.AutoSize = true;
-            txtLogin.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
-            txtLogin.Location = new Point(66, 61);
+            txtLogin.Location = new Point(202, 114);
             txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(47, 17);
-            txtLogin.TabIndex = 0;
-            txtLogin.Text = "Login:";
+            txtLogin.Size = new Size(164, 31);
+            txtLogin.TabIndex = 2;
             // 
             // txtSenha
             // 
-            txtSenha.AutoSize = true;
-            txtSenha.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
-            txtSenha.Location = new Point(66, 111);
+            txtSenha.Location = new Point(202, 155);
             txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(49, 17);
-            txtSenha.TabIndex = 1;
-            txtSenha.Text = "Senha:";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(135, 58);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(164, 23);
-            textBox1.TabIndex = 2;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(135, 108);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(164, 23);
-            textBox2.TabIndex = 3;
+            txtSenha.Size = new Size(164, 31);
+            txtSenha.TabIndex = 3;
             // 
             // btnEntrar
             // 
-            btnEntrar.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnEntrar.Location = new Point(156, 180);
+            btnEntrar.Location = new Point(182, 286);
             btnEntrar.Name = "btnEntrar";
-            btnEntrar.Size = new Size(88, 23);
+            btnEntrar.Size = new Size(112, 34);
             btnEntrar.TabIndex = 4;
-            btnEntrar.Text = "Cadastra-se";
+            btnEntrar.Text = "Entrar";
             btnEntrar.UseVisualStyleBackColor = true;
             btnEntrar.Click += btnEntrar_Click;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.CornflowerBlue;
-            ClientSize = new Size(862, 526);
+            BackColor = Color.Cornsilk;
+            ClientSize = new Size(511, 531);
             Controls.Add(btnEntrar);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
             Controls.Add(txtSenha);
             Controls.Add(txtLogin);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Name = "Form1";
             Text = "Form1";
-            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Label txtLogin;
-        private Label txtSenha;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private Label label1;
+        private Label label2;
+        private TextBox txtLogin;
+        private TextBox txtSenha;
         private Button btnEntrar;
     }
 }
